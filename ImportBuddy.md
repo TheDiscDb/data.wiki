@@ -1,6 +1,6 @@
 # Installing ImportBuddy
 Download the latest release here:
-https://github.com/lfoust/thediscdb-data/tree/main/tools/ImportBuddy/releases
+https://github.com/lfoust/thediscdb-data/releases/
 
 Unzip to the folder you would like to run ImportBuddy from
 
