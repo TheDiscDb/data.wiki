@@ -40,6 +40,12 @@ This is the first step to importing a new title or disc. In order to import a ti
 * The ASIN of the release you are importing
 * The image URL of the release
 
+### Shortcut when importing multi-disc sets
+When importing multi disc sets (such as TV Series) when doing an import for any disc after the first one, you can type 'x' in as the name to search for and ImportBuddy will allow you to select a Movie or Series from a recent list which is a quick shortcut for adding more discs.
+
+![image](https://user-images.githubusercontent.com/83316/191894356-fc0bf562-e6af-410c-b03a-d7452b197200.png)
+
+
 ## Finalize
 Once you have imported each disc in a release and have mapped out the contents of each disc, you can run finalize on the release folder to check for errors and ready the data files for submission
 
