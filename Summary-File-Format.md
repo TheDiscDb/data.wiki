@@ -57,3 +57,4 @@ These fields can be specified in some cases but are not required.
 
  - **Year** - you can specify a year along with a movie or episode. This is helps with the import processes but is not currently stored anywhere in the DiscDb database
  - **Upc** - This is an optional way of storing the UPC for an item in the summary file rather than the discxx.json file.
+ - **Description** - Provide any extra details about an item on the disc. Often times this text can come from the menus on the disc.
