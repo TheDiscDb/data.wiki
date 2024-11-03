@@ -50,6 +50,3 @@ When importing multi disc sets (such as TV Series) when doing an import for any 
 
 ## Finalize
 Once you have imported each disc in a release and have mapped out the contents of each disc, you can run finalize on the release folder to check for errors and ready the data files for submission
-
-## Rebuild Metadata
-This task is used to rebuild the metata.json, imdb.json, and tmdb.json files
