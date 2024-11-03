@@ -10,7 +10,7 @@ Edit the appsettings.json file and set the correct values for:
 The path to where you have cloned the discdb-data repo goes here:
 ```javascript
 "ImportBuddy": {
-    "OutputPath": "C:\\repos\\thediscdb-data\\data"
+    "DataRepositoryPath": "C:\\repos\\thediscdb-data\\data"
 }
 ```
 
@@ -28,6 +28,8 @@ The path where you have makemkv installed and the list of drives you have on you
   ]
 }
 ```
+For Linux, you can edit the values in the `appsettings.linux.json` file.
+
 
 If you only have one drive on your system, the index will likely be 0. If not you can get the list of drives from running makemkv and opening a disc.
 
