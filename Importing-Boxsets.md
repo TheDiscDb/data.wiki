@@ -97,4 +97,7 @@ Then add each disc of the boxset:
 As noted above, the `Slug` should match the slug specified in the `discXX.json` file above.
 
 ## Automation
-There is currently no automation around creating/importing boxsets. This is something that will added to ImportBuddy in the future.
+ImportBuddy has been retired. Use the supported
+[website contribution workflow](https://thediscdb.com/contribute) and
+[contribution guide](https://thediscdb.com/help/contributing) for current
+submission options.

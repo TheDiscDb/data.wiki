@@ -7,10 +7,12 @@ Use TheDiscDb website's supported contribution and edit-suggestion workflows:
 
 The complete disc-scanning flow currently requires Chrome or Edge.
 
-ImportBuddy is deprecated and unsupported. Its downloads and source will be
-removed on September 13, 2026. See the
+ImportBuddy has been retired and is unsupported. Its downloads, version tags,
+source code, and publishing workflow have been removed. See the
 [retirement announcement](https://github.com/orgs/TheDiscDb/discussions/629)
-for details.
+for details. The final source is preserved for historical reference in the
+[`archive/importbuddy-final`](https://github.com/TheDiscDb/data/tree/archive/importbuddy-final/tools/ImportBuddy)
+tag.
 
 This retirement does not change the data repository's pull-request permissions
 or decide how existing open pull requests will be handled. Any later

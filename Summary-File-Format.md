@@ -27,7 +27,7 @@ Segment map: 274
 File name: The Life Aquatic with Steve Zissou (2004) [1080p].mkv
 ```
 
-Note that MakeMKV often places a language in the **Title** field like the _(English)_ in the screen shot above. This should be removed and will produce a warning in ImportBuddy when trying to finalize a release.
+Note that MakeMKV often places a language in the **Title** field like the _(English)_ in the screen shot above. Remove this language suffix before submitting the release.
 
 ## Type
 Type is a required field which specifies the type of track you are mapping. The possible values are:
